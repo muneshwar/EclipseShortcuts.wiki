@@ -1,1 +1,3 @@
 Welcome to the EclipseShortcuts wiki!
+
+https://www.codejava.net/ides/eclipse/25-eclipse-shortcut-keys-for-code-editing
